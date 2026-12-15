@@ -9,7 +9,7 @@
   "devDependencies": {
     "@rollup/plugin-commonjs": "^29.1.1",
     "@rollup/plugin-node-resolve": "^16.0.0",
-    "rollup": "^2.80.0",
+    "rollup": "^4.0.0",
     "rollup-plugin-livereload": "^1.0.0",
     "rollup-plugin-svelte": "^7.0.0",
     "rollup-plugin-terser": "^5.1.2",
